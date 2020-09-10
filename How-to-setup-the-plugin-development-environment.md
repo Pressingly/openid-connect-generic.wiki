@@ -15,36 +15,28 @@ In your terminal, replacing USER_NAME with your GitHub username::
 $ git clone git@github.com:USER_NAME/openid-connect-generic.git
 ```
 
-## Install dependencies
+## Setup Plugin Development Environment
 1. Change to plugin clone directory:
 ```
 $ cd ~/<your clone path>/openid-connect-generic
 ```
-2. Install Composer dependencies:
+2. Install development dependencies & configure environment:
 ```
-$ composer install
-```
-3. Install NPM dependencies:
-```
-$ npm install
-```
-4. Setup/Configure Local WordPress build:
-```
-cd wordpress && composer install && npm install && npm run build
-```
-5. Update Composer Autoloader:
-```
-cd .. && composer install --optimize-autoloader
+$ npm run setup
 ```
 
 ## Managing the Local Docker Environment
 1. Startup Local Development instance:
 ```
-$ npm run wp-env start
+$ npm start
 ```
 2. Shutdown Local Development instance:
 ```
-$ npm run wp-env stop
+$ npm stop
+```
+3. Restart Local Development instance:
+```
+$ npm restart
 ```
 
 ### Local Development Environment Advanced Topics
