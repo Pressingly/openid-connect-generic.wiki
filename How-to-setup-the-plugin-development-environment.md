@@ -12,7 +12,7 @@ Before starting, make sure you have the following software installed and working
 ## Clone the repository
 In your terminal, replacing USER_NAME with your GitHub username::
 ```
-$ git clone git@github.com:oidc-wp/openid-connect-generic.git
+$ git clone git@github.com:USER_NAME/openid-connect-generic.git
 ```
 
 ## Install dependencies
