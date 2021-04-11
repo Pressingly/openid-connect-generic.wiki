@@ -9,7 +9,8 @@
     - <del>[openid-connect-generic-alter-user-claim](#openid-connect-generic-alter-user-claim)</del>
     - [openid-connect-generic-alter-user-data](#openid-connect-generic-alter-user-data)
     - [openid-connect-generic-settings-fields](#openid-connect-generic-settings-fields)
-    - [openid-connect-generic-cookie-redirect-url](#openid-connect-generic-cookie-redirect-url)
+    - <del>[openid-connect-generic-cookie-redirect-url](#openid-connect-generic-cookie-redirect-url)</del> (deprecated as of 3.8.3)
+    - [openid-connect-generic-client-redirect-to](#openid-connect-generic-client-redirect-to)
     - [openid-connect-modify-token-response-before-validation](#openid-connect-modify-token-response-before-validation)
     - [openid-connect-modify-id-token-claim-before-validation](#openid-connect-modify-id-token-claim-before-validation)
 - [Actions](#actions)
@@ -225,9 +226,18 @@ Field types:
 - checkbox
 - select (requires an array of "options")
 
-### `openid-connect-generic-cookie-redirect-url`
+### <del>`openid-connect-generic-cookie-redirect-url`</del>
 
+**Deprecated** - This filter should no longer be used as of version 3.8.3, cookies are no longer being set.
+
+<del>
 Modify the redirect url stored as a cookie.
+
+Provides 1 argument: `$redirect_url`
+</del>
+### `openid-connect-generic-client-redirect-to`
+
+Modify the redirect URL stored with the state in a transient.
 
 Provides 1 argument: `$redirect_url`
 
