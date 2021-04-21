@@ -1,1 +1,0 @@
-**Credits**: *Much of these instructions were written using the [10up Version Control Best Practices](https://10up.github.io/Engineering-Best-Practices/version-control/) as a baseline.*
