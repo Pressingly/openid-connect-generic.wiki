@@ -89,3 +89,7 @@ When a release is published a GitHub Action will be triggered to build a release
 ## Post-Release Finalization
 
 Once the release has been deployed, merge `main` into `dev` so that `dev` includes all of the work that was done in the release branch and is aware of the current state of `main`.
+
+
+***
+**Credits**: *Much of these instructions were written using the [10up Version Control Best Practices](https://10up.github.io/Engineering-Best-Practices/version-control/) as a baseline.*
