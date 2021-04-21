@@ -76,13 +76,13 @@ This includes running some checks, updating the GitHub `README.md` from the Word
 npm run build
 ```
 
-### Commit Prepared Release
+### Commit & Merge Prepared Release
 
-Once ready commit the changes and push the branch to GitHub. Open up a Pull Request against `main` and merge the release branch (using a non-fast-forward merge) into `main` for deployment.
+Once the release changes are ready commit and push the branch to GitHub. Open up a Pull Request against `main` and merge the release branch (using a non-fast-forward merge which is the default style of GitHub Pull Request merge) into `main` for deployment.
 
 ## Deploying
 
-Once all code quality checks have completed prepare a new GitHub Release using the "Draft a new release" functionality. Include a Tag that matches the version bump that was performed in in the release branch, targeting the `main` branch. Provide a release title that indicates the version and type of release (i.e. "3.8.5 Maintenance Release", "3.9.0 Feature Release"). The release description should be the same as the Changelog entry for the same release number. When all items have been provided "Publish release".
+Once all code quality checks have completed against `main` prepare a new GitHub Release using the "Draft a new release" functionality. Include a Tag that matches the version bump that was performed in in the release branch, targeting the `main` branch. Provide a release title that indicates the version and type of release (i.e. "3.8.5 Maintenance Release", "3.9.0 Feature Release"). The release description should be the same as the Changelog entry for the same release number. When all items have been provided "Publish release".
 
 When a release is published a GitHub Action will be triggered to build a release version of the plugin and deploy it to the WordPress.org Plugin repository via Subversion.
 
