@@ -60,8 +60,38 @@ We follow the [WordPress Core style of versioning](https://make.wordpress.org/co
 
 #### Version Bump
 
+Updating the plugin version uses [NPM package versioning](https://docs.npmjs.com/cli/v7/commands/npm-version) along with a Grunt task that will update key plugin code and documentation with a matching version.
+
 ```ssh
 npm run version:bump major | minor | patch
+```
+
+Examples of incrementing the plugin version would be:
+
+##### 3.8.5 to 3.8.6
+
+```ssh
+npm run version:bump patch
+```
+
+##### 3.8.5 to 3.9.0
+
+```ssh
+npm run version:bump minor
+```
+
+##### 3.8.5 to 4.0.0
+
+```ssh
+npm run version:bump major
+```
+
+##### to 4.0.1
+
+To set a specific version without a **PATCH**/**MINOR**/**MAJOR** you can supply that specific version.
+
+```ssh
+npm run version:bump 4.0.1
 ```
 
 ### Update the Change Logs
