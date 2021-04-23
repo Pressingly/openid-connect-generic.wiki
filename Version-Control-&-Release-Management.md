@@ -52,7 +52,7 @@ In order to avoid large merge conflicts, merges should occur early and often. Do
 
 ## Preparing a Release
 
-When `dev` is at a state where it's ready to form a new release, create a new `release-<version>` branch off of `dev`. In this branch, you'll bump version numbers, update documentation, and generally prepare your release.
+When `dev` is at a state where it's ready to form a new release, create a new `release/<version>` branch off of `dev`. In this branch, you'll bump version numbers, update documentation, and generally prepare your release.
 
 ### Versioning
 
