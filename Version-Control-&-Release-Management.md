@@ -80,7 +80,7 @@ npm run version:bump patch
 npm run version:bump minor
 ```
 
-##### 3.8.5 to 4.0.0
+##### 3.9.1 to 4.0.0
 
 ```ssh
 npm run version:bump major
