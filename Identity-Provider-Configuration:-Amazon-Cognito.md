@@ -1,4 +1,3 @@
-# Coming Soon...
 ## IDP Reference Resources
 * https://docs.aws.amazon.com/cognito/latest/developerguide/open-id.html
 * https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-oidc-idp.html
