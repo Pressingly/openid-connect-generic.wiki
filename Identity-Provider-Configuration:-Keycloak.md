@@ -7,7 +7,7 @@
 
 # Overview
 
-The settings outline in this guide are a starting point reference of a known working Keycloak OpenID Connect Client configuration for the OpenID Connect Generic plugin. As will all Identity Providers many other configuration options within the platform could effect how these settings work. This setup was performed using the Keycloak on Docker setup with a basic setup and creating a new realm, not using the default `Master` realm.
+The settings outline in this guide are a starting point reference of a known working Keycloak OpenID Connect Client configuration for the OpenID Connect Generic plugin. As with all Identity Providers many other configuration options within the platform could effect how these settings work. This setup was performed using the Keycloak on Docker setup with a basic setup and creating a new realm, not using the default `Master` realm.
 
 # Keycloak OpenID Connect Client Configuration
 
@@ -36,7 +36,7 @@ When setting up the plugin on the WordPress site most of the key client configur
 
 This will provide all of the endpoints needed for configuring the plugin, as well as the supported claims that are the attributes to be used for matching & creating user accounts.
 
-1. Copy the Client Secret from the "Credentials" tab within Keycloak for the configured client. The "Client ID" is what was initial created and listed on the "Settings" tab and the "Client Secret Key" is the "Secret" on the "Cedentials" tab.
+1. Copy the Client Secret from the "Credentials" tab within Keycloak for the configured client. The "Client ID" is what was initial created and listed on the "Settings" tab and the "Client Secret Key" is the "Secret" on the "Credentials" tab.
 [[/images/6_client_credentials.png|Client Credentials]]
 2. Enter the "Client ID" & "Client Secret Key" into the plugin settings screen.
 3. Enter in the "OpenID Scopes" with the recommended list of `email profile openid offline_access`.
