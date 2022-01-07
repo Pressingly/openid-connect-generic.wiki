@@ -13,30 +13,26 @@ The settings outline in this guide are a starting point reference of a known wor
 
 ## A. Create the OpenID Connect Client
 
-1. The first step is to login to the Keycloak Administration Console and switch to the realm you will use for authentication. After logging in navigate to "Clients", and click "Create".
-[[/images/0_create_client.png|Realm Configured Clients List]]
-2. Next enter in a "Client ID", this must be a unique ID with no spaces, that will identify the WordPress site that will be authenticating to the Keycloak server. As well as the "Root URL".
-[[/images/1_create_client.png|Add Client Screen]]
+1. The first step is to login to the Keycloak Administration Console and switch to the realm you will use for authentication. After logging in navigate to "Clients", and click "Create".<br>[[/images/0_create_client.png|Realm Configured Clients List]]
+2. Next enter in a "Client ID", this must be a unique ID with no spaces, that will identify the WordPress site that will be authenticating to the Keycloak server. As well as the "Root URL".<br>[[/images/1_create_client.png|Add Client Screen]]
 
 ## B. Configure the OpenID Connect Client
 
-1. Configure the client per the screenshot. The key items to be set are: "Access Type" set to "confidential", "Standard Flow Enabled" set to "On", "Direct Access Grants Enabled" set to "Off".
-[[/images/2_configure_client.png|Client Configuration Settings Screen Top Section]]
-2. The additional items to not are the setup of "Root URL", "Valid Redirect URIs", "Base URL", "Admin URL".
-[[/images/3_configure_client.png|Client Configuration Settings Screen Bottom Section]]
-3. The OpenID Connect Compatibility Modes should be setup to allow Refresh Tokens.
-[[/images/4_configure_client.png|OpenID Connect Compatibility Modes Section]]
+1. Configure the client per the screenshot. The key items to be set are: "Access Type" set to "confidential", "Standard Flow Enabled" set to "On", "Direct Access Grants Enabled" set to "Off".<br>[[/images/2_configure_client.png|Client Configuration Settings Screen Top Section]]
+2. The additional items to not are the setup of "Root URL", "Valid Redirect URIs", "Base URL", "Admin URL", and "Backchannel Logout Session Required" should be "Off".<br>[[/images/3_configure_client.png|Client Configuration Settings Screen Bottom Section]]
+3. The OpenID Connect Compatibility Modes should be setup to allow Refresh Tokens.<br>[[/images/4_configure_client.png|OpenID Connect Compatibility Modes Section]]
 
 ## C. Setup Client Scopes
 
 Setup the Assigned Default and Assigned Optional Scopes with a minimum of Assigned Scopes being `email` and `profile`, others can be included as needed.
+
 [[/images/5_configure_client_scopes.png|Client Scopes Configuration]]
 
 # WordPress OpenID Connect Generic Plugin Configuration
 
 When setting up the plugin on the WordPress site most of the key client configuration can be found from the Keycloak Realm OpenID Connect configuration endpoint.
 
-> Example: https://<keycloak-domain>/auth/realms/<realm-id>/.well-known/openid-configuration
+> Example: `https://<keycloak-domain>/auth/realms/<realm-id>/.well-known/openid-configuration`
 
 This will provide all of the endpoints needed for configuring the plugin, as well as the supported claims that are the attributes to be used for matching & creating user accounts.
 
@@ -52,4 +48,3 @@ This will provide all of the endpoints needed for configuring the plugin, as wel
 9. "Enable Refresh Token" should be checked.
 
 With this setup you should now be able to login with your Keycloak server as the IDP and logout of WordPress & Keycloak resulting with being taken back to the WordPress login screen.
-
