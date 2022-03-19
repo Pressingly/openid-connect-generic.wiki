@@ -22,7 +22,8 @@ $ cd ~/<your clone path>/openid-connect-generic
 ```
 2. Install development dependencies & configure environment:
 ```
-$ npm run setup
+$ npm ci
+$ npm run setup:composer
 ```
 
 ## Managing the Local Docker Environment
