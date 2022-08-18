@@ -11,7 +11,7 @@ The settings outline in this guide are a starting point reference of a known wor
 
 # Configuration of User Pool on AWS Cognito
 
-## Create A User Pool:
+## Create A User Pool
 
 **Annotations:**
 
@@ -58,7 +58,7 @@ For this exercise, we stick with the default Cognito User Pool.
 
 ![AWS Cognito Create New User Pool 5 Screenshot 2022-08-16 at 10-11-15 Create user pool](https://user-images.githubusercontent.com/32608044/184853782-e0ce6f1b-41cb-4eb2-ab4e-acb0da55248d.png)
 
-## Create the OpenID Connect Client Application
+# Create the OpenID Connect Client Application
 
 **Annotations:**
 
@@ -83,7 +83,7 @@ For this exercise, we stick with the default Cognito User Pool.
 
 ![AWS Cognito Create New User Pool 6 (c) Screenshot 2022-08-16 at 10-16-59 Create user pool](https://user-images.githubusercontent.com/32608044/184855342-34f0f847-8eb2-47ca-b824-5a09976fff69.png)
 
-## Review and Create AWS Cognito User Pool & Client Application
+# Review and Create AWS Cognito User Pool & Client Application
 
 **Annotations:**
 
@@ -97,7 +97,7 @@ For this exercise, we stick with the default Cognito User Pool.
 
 ![AWS Cognito Create New User Pool 7 (b) Screenshot 2022-08-16 at 10-20-07 Create user pool](https://user-images.githubusercontent.com/32608044/184856105-e08e5092-834b-4824-8587-cb31382b771b.png)
 
-## Test Cognito Hosted Page
+# Test Cognito Hosted Login Page
 
 **Annotations:**
 
@@ -122,7 +122,6 @@ For this exercise, we stick with the default Cognito User Pool.
 - If you see the default screen below, your app's hosted page is created successfully.
 
 ![AWS Cognito Create New User Pool 8 (d) Screenshot 2022-08-16 at 10-26-03 Signin](https://user-images.githubusercontent.com/32608044/184859974-9d3957ad-0d11-40ac-8564-7f51f3d5c247.png)
-
 
 # Configuration of WordPress Plugin - [OpenID Connect - Generic Client](https://wordpress.org/plugins/daggerhart-openid-connect-generic/) for AWS Cognito
 
