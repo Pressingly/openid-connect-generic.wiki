@@ -1,5 +1,6 @@
 The plugin supports setting many of the core plugin settings via PHP constant defined in the `wp-config.php` or when using a library such as [PHP dotenv](https://github.com/vlucas/phpdotenv).
 
+- Login Type: `OIDC_LOGIN_TYPE`
 - Client ID: `OIDC_CLIENT_ID`
 - Client Secret Key: `OIDC_CLIENT_SECRET`
 - Login Endpoint URL: `OIDC_ENDPOINT_LOGIN_URL`
