@@ -1,8 +1,8 @@
-The `main` branch of the repository represents a stable, released, versioned plugin release. Ongoing development will happen in feature branches branched off a `dev` branch, which is itself branched off `main`. This pattern is commonly referred to as [the Gitflow workflow](https://www.atlassian.com/git/tutorials/comparing-workflows#gitflow-workflow).
+The `main` branch of the repository represents a stable, released, versioned plugin release. Ongoing development will happen in feature branches branched off a `develop` branch, which is itself branched off `main`. This pattern is commonly referred to as [the Gitflow workflow](https://www.atlassian.com/git/tutorials/comparing-workflows#gitflow-workflow).
 
 ## Branching
 
-New features should be branched off `dev` and, once complete, merged back into `dev` via a Pull Request, using a squash merge in order to keep a clean commit history.
+New features should be branched off `develop` and, once complete, merged back into `develop` via a Pull Request, using a squash merge in order to keep a clean commit history.
 
 ### Commits
 
@@ -52,7 +52,7 @@ In order to avoid large merge conflicts, merges should occur early and often. Do
 
 ## Preparing a Release
 
-When `dev` is at a state where it's ready to form a new release, create a new `release/<version>` branch off of `dev`. In this branch, you'll bump version numbers, update documentation, and generally prepare your release.
+When `develop` is at a state where it's ready to form a new release, create a new `release/<version>` branch off of `develop`. In this branch, you'll bump version numbers, update documentation, and generally prepare your release.
 
 ### Versioning
 
@@ -96,7 +96,7 @@ npm run version:bump 4.0.1
 
 ### Update the Change Logs
 
-This repository contains a `CHANGELOG.md` file, to help provide an accurate, up-to-date record of changes that make it easy to see – in human-friendly terms – what has changed between releases without having to read through the entire Git history. As a general rule, every merge into the `dev` branch should contain at least one line in the change log, describing the feature or fix. This changelog is used as the source for the changelog found in the plugin `readme.txt`, which is also available to users of the WordPress.org plugin repository. Both the `CHANGELOG.md` and the `readme.txt` need to be independently updated.
+This repository contains a `CHANGELOG.md` file, to help provide an accurate, up-to-date record of changes that make it easy to see – in human-friendly terms – what has changed between releases without having to read through the entire Git history. As a general rule, every merge into the `develop` branch should contain at least one line in the change log, describing the feature or fix. This changelog is used as the source for the changelog found in the plugin `readme.txt`, which is also available to users of the WordPress.org plugin repository. Both the `CHANGELOG.md` and the `readme.txt` need to be independently updated.
 
 ### Generate a Build
 
@@ -118,7 +118,7 @@ When a release is published a GitHub Action will be triggered to build a release
 
 ## Post-Release Finalization
 
-Once the release has been deployed, merge `main` into `dev` so that `dev` includes all of the work that was done in the release branch and is aware of the current state of `main`.
+Once the release has been deployed, merge `main` into `develop` so that `develop` includes all of the work that was done in the release branch and is aware of the current state of `main`.
 
 
 ***
