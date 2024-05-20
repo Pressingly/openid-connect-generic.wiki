@@ -1,4 +1,7 @@
+This page will guide you through the process of setting up the plugin development environment on your local machine. It should work on Linux, macOS, or Windows 10 with the Linux Subsystem.
+
 ## Pre-requisites
+Before starting, make sure you have the following software installed and working on your machine:
 
 1. [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) to clone the plugin repository (or your fork of the plugin repository).
 2. [NPM](https://www.npmjs.com/get-npm) to install Node packages used to build assets and other tasks. (*v12.18.3 at the time of last update.*)
@@ -12,10 +15,9 @@ $ git clone git@github.com:USER_NAME/openid-connect-generic.git
 ```
 
 ## Setup using Visual Studio Code
-
 In your VS Code, install [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension.
 
-After installing the extension, open the `openid-connect-generic` folder in VS Code:
+After installing the extension, open the `openid-connect-generic` repo in VS Code:
 
 - VS Code will detect the `.devcontainer/devcontainer.json` file and prompt you to "Reopen in Container." Click open and wait for it to setup.
 - If the prompt doesn't appear, you can manually trigger it from the VS Code Command Palette (**Ctrl+Shift+P** or **Cmd+Shift+P** on macOS). Search for "Dev Containers: Reopen in Container" and select this option.
